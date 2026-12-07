@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Udesha Perera — Graphic Designer & Visual Artist</title>
+  <meta name="description" content="Portfolio of Udesha Perera, a Sri Lankan graphic designer and visual artist creating brand identities, social media design, posters, digital artwork and photo manipulation." />
+  <meta name="theme-color" content="#09090D" />
+  <meta property="og:title" content="Udesha Perera — Graphic Designer & Visual Artist" />
+  <meta property="og:description" content="Turning ideas into visual experiences. Branding, posters, social media design, digital artwork and photo manipulation from Sri Lanka." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/portfolio/branding-01.svg" />
+  <link rel="icon" href="images/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Udesha Perera",
+    "jobTitle": "Graphic Designer & Visual Artist",
+    "slogan": "Design. Create. Inspire.",
+    "address": { "@type": "PostalAddress", "addressCountry": "LK" },
+    "knowsAbout": ["Brand Identity Design", "Logo Design", "Social Media Creative Design", "Poster Design", "Business Card Design", "Flyer and Brochure Design", "Photo Manipulation", "Digital Artwork", "Typography", "Video Editing"]
+  }
+  </script>
+<base target="_blank">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Udesha Perera home">
+        <span class="brand-mark">UP</span>
+        <span class="brand-text"><strong>UDESHA PERERA</strong><small>Design. Create. Inspire.</small></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#works">Selected Works</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a class="nav-cta" href="#contact">Let’s Work Together</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="orb orb-one"></span>
+        <span class="orb orb-two"></span>
+        <span class="grid-lines"></span>
+        <span class="floating-shape shape-a"></span>
+        <span class="floating-shape shape-b"></span>
+        <span class="floating-shape shape-c"></span>
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-reveal>Sri Lanka · Graphic Designer & Visual Artist</p>
+          <h1 id="hero-title" class="hero-title" data-reveal>
+            <span class="line">UDESHA</span>
+            <span class="line gradient-text">PERERA</span>
+          </h1>
+          <p class="hero-headline" data-reveal>Turning Ideas Into Visual Experiences.</p>
+          <p class="hero-description" data-reveal>I create meaningful visual identities, creative digital artwork and impactful graphic designs that connect brands with people.</p>
+          <div class="hero-actions" data-reveal>
+            <a class="btn btn-primary" href="#works">Explore My Work</a>
+            <a class="btn btn-ghost" href="#contact">Let’s Work Together</a>
+          </div>
+          <dl class="hero-meta" data-reveal>
+            <div><dt>Focus</dt><dd>Branding / Digital Art</dd></div>
+            <div><dt>Tools</dt><dd>Photoshop / Illustrator</dd></div>
+            <div><dt>Base</dt><dd>Sri Lanka · Remote Worldwide</dd></div>
+          </dl>
+        </div>
+        <div class="hero-art" data-reveal aria-label="Abstract purple 3D-inspired graphic artwork">
+          <div class="art-frame" data-parallax="0.06">
+            <img src="images/portfolio/art-01.svg" alt="Abstract violet digital artwork placeholder with gradients and editorial composition" width="1200" height="900" />
+            <div class="art-card art-card-a"><span>Ps</span><strong>Creative Compositions</strong></div>
+            <div class="art-card art-card-b"><span>Ai</span><strong>Vector Identity Systems</strong></div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section"><span></span>Scroll</a>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container section-grid">
+        <div class="section-kicker" data-reveal>
+          <span>01</span>
+          <p>About</p>
+        </div>
+        <div class="section-main">
+          <h2 id="about-title" data-reveal>The Designer Behind the Designs.</h2>
+          <div class="about-layout">
+            <figure class="portrait-card" data-reveal>
+              <img src="images/profile/udesha-perera.svg" alt="Portrait placeholder for Udesha Perera" width="1000" height="1200" loading="lazy" />
+              <figcaption>Replace this SVG with a professional designer portrait.</figcaption>
+            </figure>
+            <div class="about-copy">
+              <p class="lead" data-reveal>I’m Udesha Perera, a graphic designer and visual artist based in Sri Lanka, passionate about creativity, visual communication, branding and digital design.</p>
+              <p data-reveal>My work blends editorial discipline with experimental composition: clean grids, expressive typography, cinematic color and art-directed imagery. I help founders, creators and teams translate strategy into visuals that feel premium, human and memorable.</p>
+              <p data-reveal>Design philosophy: start with the story, respect the audience, and obsess over the details — from kerning and contrast to the final export.</p>
+              <div class="about-points" data-reveal>
+                <article>
+                  <h3>Creative Journey</h3>
+                  <p>From sketchbook experiments to full brand systems, social campaigns, print collateral and digital artwork.</p>
+                </article>
+                <article>
+                  <h3>Experience</h3>
+                  <p>Editable achievements area: add client names, campaigns, awards, exhibitions or freelance milestones.</p>
+                </article>
+                <article>
+                  <h3>Approach</h3>
+                  <p>Research-led concepts, fast iterations and polished delivery for international clients and remote teams.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section works" id="works" aria-labelledby="works-title">
+      <div class="container section-grid">
+        <div class="section-kicker" data-reveal>
+          <span>02</span>
+          <p>Selected Works</p>
+        </div>
+        <div class="section-main">
+          <div class="works-head">
+            <h2 id="works-title" data-reveal>A portfolio built like a digital exhibition.</h2>
+            <p data-reveal>Filter by discipline. Open any project for a case-study modal with tools, role and full-screen artwork viewing.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Portfolio category filters" data-reveal>
+            <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="branding">Branding & Logo</button>
+            <button class="filter-btn" type="button" data-filter="social">Social Media</button>
+            <button class="filter-btn" type="button" data-filter="poster">Poster & Ads</button>
+            <button class="filter-btn" type="button" data-filter="card">Business Cards</button>
+            <button class="filter-btn" type="button" data-filter="flyer">Flyer & Brochure</button>
+            <button class="filter-btn" type="button" data-filter="art">Digital Artwork</button>
+            <button class="filter-btn" type="button" data-filter="photo">Photo Manipulation</button>
+            <button class="filter-btn" type="button" data-filter="type">Typography</button>
+          </div>
+          <div class="portfolio-grid" data-portfolio-grid aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container section-grid">
+        <div class="section-kicker" data-reveal>
+          <span>03</span>
+          <p>Services</p>
+        </div>
+        <div class="section-main">
+          <h2 id="services-title" data-reveal>Creative Services</h2>
+          <div class="service-grid">
+            <article class="service-card" data-reveal><span class="service-icon">◐</span><h3>Brand Identity Design</h3><p>Visual systems, guidelines and brand worlds with a clear point of view.</p></article>
+            <article class="service-card" data-reveal><span class="service-icon">✦</span><h3>Logo Design</h3><p>Memorable marks built from strategy, geometry and typography.</p></article>
+            <article class="service-card" data-reveal><span class="service-icon">▣</span><h3>Social Media Creative Design</h3><p>Scroll-stopping campaign visuals, carousels and content templates.</p></article>
+            <article class="service-card" data-reveal><span class="service-icon">◭</span><h3>Advertising & Promotional Design</h3><p>Launch visuals and promotional graphics with strong conversion hierarchy.</p></article>
+            <article class="service-card" data-reveal><span class="service-icon">◧</span><h3>Poster Design</h3><p>Editorial posters with oversized type, rhythm and dramatic composition.</p></article>
+            <article class="service-card" data-reveal><span class="service-icon">▤</span><h3>Business Card Design</h3><p>Premium print-ready cards that make introductions feel designed.</p></article>
+            <article class="service-card" data-reveal><span class="service-icon">▦</span><h3>Flyer & Brochure Design</h3><p>Clean information design for events, products and services.</p></article>
+            <article class="service-card" data-reveal><span class="service-icon">✺</span><h3>Photo Manipulation</h3><p>Compositing, retouching and surreal visual storytelling.</p></article>
+            <article class="service-card" data-reveal><span class="service-icon">▶</span><h3>Video Editing</h3><p>Editable service slot for reels, promos and motion-led content.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="container section-grid">
+        <div class="section-kicker" data-reveal>
+          <span>04</span>
+          <p>Software</p>
+        </div>
+        <div class="section-main">
+          <h2 id="skills-title" data-reveal>Software & Skills</h2>
+          <p class="section-intro" data-reveal>Proficiency values are intentionally editable placeholders — update them honestly as your skills grow.</p>
+          <div class="software-grid">
+            <article class="software-card" data-reveal>
+              <div class="software-badge">Ps</div>
+              <div>
+                <h3>Adobe Photoshop</h3>
+                <ul>
+                  <li>Photo Manipulation</li>
+                  <li>Image Editing</li>
+                  <li>Digital Artwork</li>
+                  <li>Creative Compositions</li>
+                </ul>
+                <label class="skill-meter"><span>Proficiency placeholder</span><input type="range" min="0" max="100" value="80" aria-label="Adobe Photoshop proficiency placeholder" /></label>
+              </div>
+            </article>
+            <article class="software-card" data-reveal>
+              <div class="software-badge">Ai</div>
+              <div>
+                <h3>Adobe Illustrator</h3>
+                <ul>
+                  <li>Logo Design</li>
+                  <li>Vector Illustration</li>
+                  <li>Typography</li>
+                  <li>Brand Identity</li>
+                </ul>
+                <label class="skill-meter"><span>Proficiency placeholder</span><input type="range" min="0" max="100" value="76" aria-label="Adobe Illustrator proficiency placeholder" /></label>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="process" aria-labelledby="process-title">
+      <div class="container section-grid">
+        <div class="section-kicker" data-reveal>
+          <span>05</span>
+          <p>Process</p>
+        </div>
+        <div class="section-main">
+          <h2 id="process-title" data-reveal>Creative Process</h2>
+          <div class="process-grid">
+            <article class="process-step" data-reveal><span>01</span><h3>Discover</h3><p>Understand the client's vision and requirements.</p></article>
+            <article class="process-step" data-reveal><span>02</span><h3>Concept</h3><p>Develop creative ideas and visual directions.</p></article>
+            <article class="process-step" data-reveal><span>03</span><h3>Design</h3><p>Transform ideas into professional designs.</p></article>
+            <article class="process-step" data-reveal><span>04</span><h3>Deliver</h3><p>Present polished final creative work.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container section-grid">
+        <div class="section-kicker" data-reveal>
+          <span>06</span>
+          <p>Testimonials</p>
+        </div>
+        <div class="section-main">
+          <h2 id="testimonials-title" data-reveal>Client Feedback</h2>
+          <div class="testimonial-grid">
+            <figure class="testimonial-card" data-reveal>
+              <blockquote>“Udesha translated our scattered notes into a confident identity system. The poster suite felt editorial, modern and unmistakably ours.”</blockquote>
+              <figcaption><strong>Client Name</strong><span>Founder · Replace with real testimonial</span></figcaption>
+            </figure>
+            <figure class="testimonial-card" data-reveal>
+              <blockquote>“Fast, detail-obsessed and creatively brave. The social campaign gave our launch a premium look across every placement.”</blockquote>
+              <figcaption><strong>Client Name</strong><span>Marketing Lead · Replace with real testimonial</span></figcaption>
+            </figure>
+            <figure class="testimonial-card" data-reveal>
+              <blockquote>“The artwork and retouching were cinematic. We received files that were clean, organized and ready for production.”</blockquote>
+              <figcaption><strong>Client Name</strong><span>Creative Director · Replace with real testimonial</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow" data-reveal>Available for select projects</p>
+          <h2 id="contact-title" data-reveal>Have a Creative Idea?</h2>
+          <p class="contact-lead" data-reveal>Let’s turn your vision into something unforgettable.</p>
+          <div class="contact-links" data-reveal>
+            <a href="mailto:hello@example.com">hello@example.com <span>Email placeholder</span></a>
+            <a href="https://wa.me/94000000000" rel="noopener" target="_blank">WhatsApp <span>+94 00 000 0000 placeholder</span></a>
+            <a href="https://www.behance.net/" rel="noopener" target="_blank">Behance <span>Add profile URL</span></a>
+            <a href="https://www.instagram.com/" rel="noopener" target="_blank">Instagram <span>Add profile URL</span></a>
+            <a href="https://www.linkedin.com/" rel="noopener" target="_blank">LinkedIn <span>Add profile URL</span></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" action="#" method="post" novalidate data-reveal>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Your name" />
+            <small class="field-error" data-error-for="name"></small>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+            <small class="field-error" data-error-for="email"></small>
+          </div>
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" required minlength="3" placeholder="Project type, timeline, budget" />
+            <small class="field-error" data-error-for="subject"></small>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required minlength="12" placeholder="Tell me about your idea…"></textarea>
+            <small class="field-error" data-error-for="message"></small>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Send Message</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+          <p class="form-note">Connect this form to your preferred backend or form service before launch.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#home" aria-label="Back to top">
+          <span class="brand-mark">UP</span>
+          <span class="brand-text"><strong>UDESHA PERERA</strong><small>GRAPHIC DESIGNER & VISUAL ARTIST</small></span>
+        </a>
+        <p class="slogan">Design. Create. Inspire.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#works">Works</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="social-links" aria-label="Social links">
+        <a href="https://www.behance.net/" target="_blank" rel="noopener" aria-label="Behance"><img src="images/icons/behance.svg" alt="" width="48" height="48" loading="lazy" /></a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="images/icons/instagram.svg" alt="" width="48" height="48" loading="lazy" /></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="images/icons/linkedin.svg" alt="" width="48" height="48" loading="lazy" /></a>
+        <a href="https://wa.me/94000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="images/icons/whatsapp.svg" alt="" width="48" height="48" loading="lazy" /></a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-current-year></span> Udesha Perera. All rights reserved.</p>
+      <p>Built as an editable portfolio starter — replace placeholders before publishing.</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-panel" role="document">
+      <button class="modal-close" type="button" data-modal-close aria-label="Close project case study">×</button>
+      <div class="modal-media">
+        <img data-modal-image src="images/portfolio/branding-01.svg" alt="" width="1200" height="900" />
+        <button class="fullscreen-btn" type="button" data-fullscreen>View Full Screen</button>
+      </div>
+      <div class="modal-content">
+        <p class="eyebrow" data-modal-category></p>
+        <h3 id="modal-title" data-modal-title></h3>
+        <p data-modal-description></p>
+        <dl class="modal-meta">
+          <div><dt>Software</dt><dd data-modal-tools></dd></div>
+          <div><dt>Role</dt><dd data-modal-role></dd></div>
+          <div><dt>Deliverables</dt><dd data-modal-deliverables></dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Full screen artwork viewer">
+    <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close full screen viewer">×</button>
+    <img src="images/portfolio/branding-01.svg" alt="Full screen portfolio artwork" />
+  </div>
+
+  <template id="portfolio-card-template">
+    <article class="portfolio-card">
+      <button class="portfolio-open" type="button">
+        <img class="portfolio-image" src="" alt="" width="1200" height="900" loading="lazy" />
+        <span class="portfolio-overlay"><span>Open Case Study</span></span>
+      </button>
+      <div class="portfolio-info">
+        <div>
+          <h3></h3>
+          <p></p>
+        </div>
+        <span class="portfolio-tag"></span>
+      </div>
+    </article>
+  </template>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
